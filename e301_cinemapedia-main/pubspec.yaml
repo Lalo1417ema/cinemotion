@@ -1,0 +1,35 @@
+name: e301_cinemapedia
+description: "CineMotion: descubre y guarda películas y series."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  animate_do: ^5.1.0
+  card_swiper: ^3.0.1
+  cloud_firestore: ^7.2.0
+  dio: ^5.11.1
+  firebase_auth: ^7.1.0
+  firebase_core: ^5.2.0
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^6.0.1
+  flutter_riverpod: ^3.4.3
+  go_router: ^18.0.2
+  google_sign_in: ^7.2.0
+  intl: ^0.20.2
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/cinemotion.png

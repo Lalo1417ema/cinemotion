@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "superb-gear-307707",
+          "appId": "1:357415128578:android:7dbf66d6e2e050453e211b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "superb-gear-307707",
+          "configurations": {
+            "android": "1:357415128578:android:7dbf66d6e2e050453e211b",
+            "web": "1:357415128578:web:8349047b929203c03e211b"
+          }
+        }
+      }
+    }
+  }
+}
