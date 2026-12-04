@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:e301_cinemapedia/domain/entities/media_comment.dart';
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
+import 'package:cinemotion/domain/entities/media_comment.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

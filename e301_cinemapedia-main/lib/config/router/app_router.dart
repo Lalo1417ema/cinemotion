@@ -1,4 +1,4 @@
-import 'package:e301_cinemapedia/presentation/screens/screens.dart';
+import 'package:cinemotion/presentation/screens/screens.dart';
 import 'package:go_router/go_router.dart';
 
 final appRouter = GoRouter(

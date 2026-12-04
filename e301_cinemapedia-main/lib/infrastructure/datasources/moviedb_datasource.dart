@@ -1,10 +1,10 @@
 import 'package:dio/dio.dart';
-import 'package:e301_cinemapedia/config/constants/environment.dart';
-import 'package:e301_cinemapedia/domain/datasources/movies_datasource.dart';
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/domain/entities/actor.dart';
-import 'package:e301_cinemapedia/domain/entities/media_search_results.dart';
-import 'package:e301_cinemapedia/infrastructure/models/moviedb/credits_response.dart';
+import 'package:cinemotion/config/constants/environment.dart';
+import 'package:cinemotion/domain/datasources/movies_datasource.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/domain/entities/actor.dart';
+import 'package:cinemotion/domain/entities/media_search_results.dart';
+import 'package:cinemotion/infrastructure/models/moviedb/credits_response.dart';
 
 class MoviedbDatasource extends MoviesDatasource {
   final dio = Dio(

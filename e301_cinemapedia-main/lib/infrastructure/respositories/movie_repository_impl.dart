@@ -1,8 +1,8 @@
-import 'package:e301_cinemapedia/domain/datasources/movies_datasource.dart';
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/domain/entities/actor.dart';
-import 'package:e301_cinemapedia/domain/entities/media_search_results.dart';
-import 'package:e301_cinemapedia/domain/repositories/movies_repository.dart';
+import 'package:cinemotion/domain/datasources/movies_datasource.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/domain/entities/actor.dart';
+import 'package:cinemotion/domain/entities/media_search_results.dart';
+import 'package:cinemotion/domain/repositories/movies_repository.dart';
 
 class MovieRepositoryImpl extends MoviesRepository {
   final MoviesDatasource datasource;

@@ -1,6 +1,6 @@
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/infrastructure/models/moviedb/movie_details.dart';
-import 'package:e301_cinemapedia/infrastructure/models/moviedb/movie_moviedb.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/infrastructure/models/moviedb/movie_details.dart';
+import 'package:cinemotion/infrastructure/models/moviedb/movie_moviedb.dart';
 
 class MovieMapper {
   static Movie movieDbToEntity(MovieMovieDB moviedb) => Movie(

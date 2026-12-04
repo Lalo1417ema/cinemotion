@@ -8,7 +8,7 @@
 
 // String movieDbResponseToJson(MovieDbResponse data) => json.encode(data.toJson());
 
-import 'package:e301_cinemapedia/infrastructure/models/moviedb/movie_moviedb.dart';
+import 'package:cinemotion/infrastructure/models/moviedb/movie_moviedb.dart';
 
 class MovieDbResponse {
     final Dates? dates;

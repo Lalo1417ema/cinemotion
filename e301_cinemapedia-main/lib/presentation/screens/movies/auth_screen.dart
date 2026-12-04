@@ -1,4 +1,4 @@
-import 'package:e301_cinemapedia/presentation/providers/firebase_providers.dart';
+import 'package:cinemotion/presentation/providers/firebase_providers.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';

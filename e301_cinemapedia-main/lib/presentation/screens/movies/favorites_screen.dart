@@ -1,5 +1,5 @@
-import 'package:e301_cinemapedia/presentation/providers/firebase_providers.dart';
-import 'package:e301_cinemapedia/presentation/widgets/widgets.dart';
+import 'package:cinemotion/presentation/providers/firebase_providers.dart';
+import 'package:cinemotion/presentation/widgets/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';

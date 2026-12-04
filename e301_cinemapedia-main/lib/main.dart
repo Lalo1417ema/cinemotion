@@ -1,6 +1,6 @@
-import 'package:e301_cinemapedia/config/router/app_router.dart';
-import 'package:e301_cinemapedia/config/theme/app_theme.dart';
-import 'package:e301_cinemapedia/firebase_options.dart';
+import 'package:cinemotion/config/router/app_router.dart';
+import 'package:cinemotion/config/theme/app_theme.dart';
+import 'package:cinemotion/firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';

@@ -1,4 +1,4 @@
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 

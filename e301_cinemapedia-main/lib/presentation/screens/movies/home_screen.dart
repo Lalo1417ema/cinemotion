@@ -1,13 +1,13 @@
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/config/helpers/media_error_message.dart';
-import 'package:e301_cinemapedia/presentation/providers/movies/initial_loading_provider.dart';
-import 'package:e301_cinemapedia/presentation/providers/movies/movies_provider.dart';
-import 'package:e301_cinemapedia/presentation/providers/movies/movies_slideshow_provider.dart';
-import 'package:e301_cinemapedia/presentation/providers/movies/tv_shows_provider.dart';
-import 'package:e301_cinemapedia/presentation/screens/movies/discover_screen.dart';
-import 'package:e301_cinemapedia/presentation/screens/movies/favorites_screen.dart';
-import 'package:e301_cinemapedia/presentation/screens/movies/search_screen.dart';
-import 'package:e301_cinemapedia/presentation/widgets/widgets.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/config/helpers/media_error_message.dart';
+import 'package:cinemotion/presentation/providers/movies/initial_loading_provider.dart';
+import 'package:cinemotion/presentation/providers/movies/movies_provider.dart';
+import 'package:cinemotion/presentation/providers/movies/movies_slideshow_provider.dart';
+import 'package:cinemotion/presentation/providers/movies/tv_shows_provider.dart';
+import 'package:cinemotion/presentation/screens/movies/discover_screen.dart';
+import 'package:cinemotion/presentation/screens/movies/favorites_screen.dart';
+import 'package:cinemotion/presentation/screens/movies/search_screen.dart';
+import 'package:cinemotion/presentation/widgets/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

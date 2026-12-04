@@ -1,5 +1,5 @@
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/presentation/providers/firebase_providers.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/presentation/providers/firebase_providers.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

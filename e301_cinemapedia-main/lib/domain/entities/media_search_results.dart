@@ -1,5 +1,5 @@
-import 'package:e301_cinemapedia/domain/entities/actor.dart';
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
+import 'package:cinemotion/domain/entities/actor.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
 
 class MediaSearchResults {
   final List<Movie> media;

@@ -1,4 +1,4 @@
-import 'package:e301_cinemapedia/domain/entities/actor.dart';
+import 'package:cinemotion/domain/entities/actor.dart';
 import 'package:flutter/material.dart';
 
 class ActorCard extends StatelessWidget {

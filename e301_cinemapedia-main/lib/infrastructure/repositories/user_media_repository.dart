@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/presentation/providers/firebase_providers.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/presentation/providers/firebase_providers.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 class UserMediaRepository {

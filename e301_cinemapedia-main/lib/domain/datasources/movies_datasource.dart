@@ -1,6 +1,6 @@
-import 'package:e301_cinemapedia/domain/entities/movie.dart';
-import 'package:e301_cinemapedia/domain/entities/actor.dart';
-import 'package:e301_cinemapedia/domain/entities/media_search_results.dart';
+import 'package:cinemotion/domain/entities/movie.dart';
+import 'package:cinemotion/domain/entities/actor.dart';
+import 'package:cinemotion/domain/entities/media_search_results.dart';
 
 abstract class MoviesDatasource {
   Future<List<Movie>> getNowPlaying({int page = 1});

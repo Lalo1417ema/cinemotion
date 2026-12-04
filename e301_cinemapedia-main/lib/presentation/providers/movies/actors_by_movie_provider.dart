@@ -1,5 +1,5 @@
-import 'package:e301_cinemapedia/domain/entities/actor.dart';
-import 'package:e301_cinemapedia/presentation/providers/providers.dart';
+import 'package:cinemotion/domain/entities/actor.dart';
+import 'package:cinemotion/presentation/providers/providers.dart';
 import 'package:flutter_riverpod/legacy.dart';
 
 final actorsByMovieProvider =
